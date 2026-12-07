@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>owui-backup privacy policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; max-width: 42rem; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.15rem; margin-top: 1.8rem; }
+  code { background: #f3f3f3; padding: 0 .25rem; border-radius: 3px; }
+</style>
+</head>
+<body>
+<h1>owui-backup privacy policy</h1>
+<p>Last updated: 7 December 2026</p>
+
+<h2>Who uses this app</h2>
+<p>owui-backup is a personal tool. Its only user is its owner (Rintaro94), who runs it on
+their own server to back up their own images to their own Google Drive. It is not
+offered to anyone else.</p>
+
+<h2>What data it accesses</h2>
+<p>The app requests one Google scope: <code>https://www.googleapis.com/auth/drive.file</code>.
+With this scope it can create files and folders in the owner's Google Drive, and see and
+change only the files and folders it created. It cannot read, list, or change any other
+file in the Drive. It does not request access to email, contacts, profile data beyond
+what Google shows during sign-in, or any other Google service.</p>
+
+<h2>What it does with the data</h2>
+<p>The app uploads image files and small JSON files describing each image (the prompt,
+the model, and the time it was created) from the owner's server to a folder in the
+owner's Google Drive. That is its only function.</p>
+
+<h2>Storage and sharing</h2>
+<p>The access token is stored only on the owner's server, in an encrypted local secret
+store. No data obtained through Google APIs is sent to any third party, sold, used for
+advertising, or used to train any model. Nothing is collected about other people.</p>
+
+<h2>Revoking access</h2>
+<p>Access can be revoked at any time at
+<a href="https://myaccount.google.com/permissions">https://myaccount.google.com/permissions</a>.
+Files already uploaded stay in the owner's Drive until the owner deletes them.</p>
+
+<h2>Contact</h2>
+<p>Questions: open an issue at
+<a href="https://github.com/Rintaro94/rintaro94.github.io/issues">github.com/Rintaro94/rintaro94.github.io</a>.</p>
+
+<p><a href="index.html">Back</a></p>
+</body>
+</html>
